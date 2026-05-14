@@ -1,0 +1,202 @@
+[
+  {
+    "claim_id": "CLM-353380",
+    "policy_number": "POL-74387024",
+    "claim_date": "2026-01-20",
+    "claim_amount": 44006.68,
+    "status": "open",
+    "customer_id": "CUST-67335",
+    "incident_type": "collision"
+  },
+  {
+    "claim_id": "CLM-586095",
+    "policy_number": "POL-71421353",
+    "claim_date": "2026-01-12",
+    "claim_amount": "not-a-number",
+    "status": "denied",
+    "customer_id": "CUST-2639",
+    "adjuster_id": "ADJ-9462",
+    "incident_type": "vandalism"
+  },
+  {
+    "claim_id": "CLM-584086",
+    "policy_number": "POL-64742265",
+    "claim_date": "2025-11-27",
+    "claim_amount": 6503.16,
+    "status": "unknown",
+    "customer_id": "CUST-77848",
+    "adjuster_id": "ADJ-8558",
+    "incident_type": "fire"
+  },
+  {
+    "claim_id": "CLM-880630",
+    "policy_number": "POL-75565048",
+    "claim_date": "2025-09-26",
+    "claim_amount": 32529.25,
+    "status": "closed",
+    "customer_id": "CUST-60203",
+    "adjuster_id": "ADJ-5945",
+    "incident_type": "vandalism",
+    "new_field_xyz": "unexpected"
+  },
+  {
+    "claim_id": "CLM-706065",
+    "policy_number": "POL-69464326",
+    "claim_date": "2025-08-28",
+    "claim_amount": 41012.65,
+    "status": "closed",
+    "customer_id": "CUST-40674",
+    "incident_type": "flood"
+  },
+  {
+    "claim_id": "CLM-651891",
+    "policy_number": "POL-52630093",
+    "claim_date": "2025-08-26",
+    "claim_amount": "not-a-number",
+    "status": "denied",
+    "customer_id": "CUST-64750",
+    "adjuster_id": "ADJ-8286",
+    "incident_type": "theft"
+  },
+  {
+    "claim_id": "CLM-396061",
+    "policy_number": "POL-44474635",
+    "claim_date": "2026-04-27",
+    "claim_amount": 27244.88,
+    "status": "unknown",
+    "customer_id": "CUST-18314",
+    "adjuster_id": "ADJ-9915",
+    "incident_type": "flood"
+  },
+  {
+    "claim_id": "CLM-241296",
+    "policy_number": "POL-38185946",
+    "claim_date": "2025-06-20",
+    "claim_amount": 35357.64,
+    "status": "open",
+    "customer_id": "CUST-91929",
+    "adjuster_id": "ADJ-6779",
+    "incident_type": "vandalism",
+    "new_field_xyz": "unexpected"
+  },
+  {
+    "claim_id": "CLM-290088",
+    "policy_number": "POL-78978112",
+    "claim_date": "2025-12-29",
+    "claim_amount": 38568.35,
+    "status": "pending",
+    "customer_id": "CUST-92290",
+    "incident_type": "flood"
+  },
+  {
+    "claim_id": "CLM-515713",
+    "policy_number": "POL-52362646",
+    "claim_date": "2025-08-11",
+    "claim_amount": "not-a-number",
+    "status": "pending",
+    "customer_id": "CUST-77216",
+    "adjuster_id": "ADJ-6286",
+    "incident_type": "collision"
+  },
+  {
+    "claim_id": "CLM-259659",
+    "policy_number": "POL-30329035",
+    "claim_date": "2025-11-24",
+    "claim_amount": 1199.34,
+    "status": "unknown",
+    "customer_id": "CUST-25458",
+    "adjuster_id": "ADJ-1397",
+    "incident_type": "collision"
+  },
+  {
+    "claim_id": "CLM-940105",
+    "policy_number": "POL-32999213",
+    "claim_date": "2025-12-27",
+    "claim_amount": 26551.71,
+    "status": "open",
+    "customer_id": "CUST-16076",
+    "adjuster_id": "ADJ-1383",
+    "incident_type": "collision",
+    "new_field_xyz": "unexpected"
+  },
+  {
+    "claim_id": "CLM-485740",
+    "policy_number": "POL-43183464",
+    "claim_date": "2025-12-22",
+    "claim_amount": 2724.01,
+    "status": "open",
+    "customer_id": "CUST-69089",
+    "incident_type": "fire"
+  },
+  {
+    "claim_id": "CLM-924084",
+    "policy_number": "POL-97773378",
+    "claim_date": "2025-09-14",
+    "claim_amount": "not-a-number",
+    "status": "open",
+    "customer_id": "CUST-37666",
+    "adjuster_id": "ADJ-2147",
+    "incident_type": "theft"
+  },
+  {
+    "claim_id": "CLM-712942",
+    "policy_number": "POL-5171015",
+    "claim_date": "2025-10-23",
+    "claim_amount": 24306.38,
+    "status": "unknown",
+    "customer_id": "CUST-32447",
+    "adjuster_id": "ADJ-7983",
+    "incident_type": "flood"
+  },
+  {
+    "claim_id": "CLM-419388",
+    "policy_number": "POL-29274672",
+    "claim_date": "2025-07-26",
+    "claim_amount": 41451.74,
+    "status": "closed",
+    "customer_id": "CUST-27388",
+    "adjuster_id": "ADJ-4897",
+    "incident_type": "fire",
+    "new_field_xyz": "unexpected"
+  },
+  {
+    "claim_id": "CLM-236805",
+    "policy_number": "POL-16432955",
+    "claim_date": "2026-03-07",
+    "claim_amount": 34864.82,
+    "status": "open",
+    "customer_id": "CUST-31097",
+    "incident_type": "vandalism"
+  },
+  {
+    "claim_id": "CLM-2307",
+    "policy_number": "POL-56914324",
+    "claim_date": "2025-12-30",
+    "claim_amount": "not-a-number",
+    "status": "closed",
+    "customer_id": "CUST-73185",
+    "adjuster_id": "ADJ-9020",
+    "incident_type": "fire"
+  },
+  {
+    "claim_id": "CLM-379602",
+    "policy_number": "POL-91298852",
+    "claim_date": "2025-07-23",
+    "claim_amount": 30804.2,
+    "status": "unknown",
+    "customer_id": "CUST-8008",
+    "adjuster_id": "ADJ-3242",
+    "incident_type": "flood"
+  },
+  {
+    "claim_id": "CLM-223901",
+    "policy_number": "POL-55533614",
+    "claim_date": "2025-05-28",
+    "claim_amount": 11895.88,
+    "status": "pending",
+    "customer_id": "CUST-30765",
+    "adjuster_id": "ADJ-8395",
+    "incident_type": "vandalism",
+    "new_field_xyz": "unexpected"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "table": "insurance_claims",
+  "expected_columns": {
+    "claim_id": "string",
+    "policy_number": "string",
+    "claim_date": "date",
+    "claim_amount": "float",
+    "status": "string",
+    "customer_id": "string",
+    "adjuster_id": "string",
+    "incident_type": "string"
+  },
+  "required_columns": ["claim_id", "policy_number", "claim_amount", "status"],
+  "constraints": {
+    "claim_amount": {"min": 0, "max": 1000000},
+    "status": {"allowed_values": ["open", "closed", "pending", "denied"]}
+  }
+}
