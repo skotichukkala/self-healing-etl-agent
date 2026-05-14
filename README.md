@@ -175,4 +175,4 @@ The self-healing pattern adds an AI layer that does what a senior data engineer 
 ## Author
 
 **Srivalli Kotichukkala**
-[LinkedIn](https://linkedin.com/in/srivalli-k) | [GitHub](https://github.com/skotichukkala)
+
